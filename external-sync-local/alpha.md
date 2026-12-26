@@ -10,4 +10,4 @@ related:
 
 # Alpha note
 
-NEW text that was delivered.
+OLD text that failed to send.
