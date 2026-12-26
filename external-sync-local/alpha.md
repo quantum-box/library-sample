@@ -5,4 +5,4 @@ title: Alpha note
 
 # Alpha note
 
-Version 3, saved while GitHub was unavailable.
+Version 4, saved by upsert.
