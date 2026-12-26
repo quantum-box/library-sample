@@ -1,7 +1,8 @@
 ---
+id: data_01marjxd2tjrn1sv2x634gqzbe
 title: Gamma note
 ---
 
 # Gamma note
 
-Edited on GitHub first.
+Edited in Library at the same time.
