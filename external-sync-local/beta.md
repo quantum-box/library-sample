@@ -4,4 +4,4 @@ title: Beta note
 
 # Beta note
 
-Fictional fixture, version 1.
+Edited on GitHub, version 2.
