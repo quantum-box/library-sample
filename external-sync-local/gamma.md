@@ -4,4 +4,4 @@ title: Gamma note
 
 # Gamma note
 
-Fictional fixture, version 1.
+Edited on GitHub first.
