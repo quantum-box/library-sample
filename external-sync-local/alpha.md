@@ -5,4 +5,4 @@ title: Alpha note
 
 # Alpha note
 
-Edited in Library, version 2.
+Version 3, saved while GitHub was unavailable.
