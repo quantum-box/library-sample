@@ -1,7 +1,8 @@
 ---
+id: data_01marjxdtz9vtzf5pk1wxab9g2
 title: Alpha note
 ---
 
 # Alpha note
 
-Fictional fixture, version 1.
+Edited in Library, version 2.
