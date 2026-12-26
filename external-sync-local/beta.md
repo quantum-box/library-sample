@@ -4,4 +4,4 @@ title: Beta note
 
 # Beta note
 
-Missed version 3.
+Version 4.
